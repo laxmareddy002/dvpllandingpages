@@ -1,0 +1,588 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Broadband, Internet & WiFi Connection Plans in Hyderabad | DVPL</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            black: '#111111', 
+                            red: '#e50914',   
+                            dark: '#000000',  
+                            light: '#f9fafb'  
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Smooth scrolling */
+        html { scroll-behavior: smooth; }
+        .gradient-text {
+            background: linear-gradient(90deg, #e50914, #ff4b4b);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .plan-card:hover { transform: translateY(-5px); box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04); }
+        .highlighted-card:hover { transform: scale(1.05) translateY(-5px); }
+    </style>
+</head>
+<body class="bg-brand-light text-slate-800 font-sans antialiased">
+
+    <nav class="bg-white shadow-md sticky top-0 z-50 relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-20 items-center">
+                <div class="flex-shrink-0 flex items-center">
+                    <a href="#">
+                        <img src="https://dvpl.in/wp-content/uploads/2024/06/Page-121Logo2.png" alt="DVPL Logo" class="h-10 w-auto opacity-90">
+                    </a>
+                </div>
+                
+                <div class="hidden md:flex space-x-8 items-center">
+                    <a href="#" class="text-gray-600 hover:text-brand-red font-medium transition">About Us</a>
+                    <a href="#data-plans" class="text-gray-600 hover:text-brand-red font-medium transition">Broadband</a>
+                    <a href="#entertainment-plans" class="text-gray-600 hover:text-brand-red font-medium transition">OTT Plans</a>
+                    
+                    <a href="tel:04067876767" class="flex items-center text-brand-black font-extrabold text-lg hover:text-brand-red transition tracking-wide">
+                        <span class="mr-2 text-brand-red"><i class="fas fa-phone-alt"></i></span> 040 6787 6767
+                    </a>
+                    
+                    <a href="#new-connection" class="bg-brand-red text-white px-5 py-2.5 rounded-full font-semibold hover:bg-red-700 transition shadow-lg shadow-red-500/30">New Connection</a>
+                </div>
+                
+                <div class="md:hidden flex items-center space-x-4">
+                    <a href="tel:04067876767" class="text-brand-red bg-red-50 p-2.5 rounded-full hover:bg-red-100 transition shadow-sm">
+                        <i class="fas fa-phone-alt"></i>
+                    </a>
+                    
+                    <button id="mobile-menu-btn" class="text-gray-600 hover:text-brand-red focus:outline-none p-2">
+                        <svg class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-gray-100 absolute w-full left-0 top-20 shadow-xl z-50">
+            <div class="px-6 pt-4 pb-8 space-y-2 flex flex-col">
+                <a href="#" class="text-gray-800 hover:text-brand-red font-bold text-lg py-3 border-b border-gray-100 transition">About Us</a>
+                <a href="#data-plans" class="text-gray-800 hover:text-brand-red font-bold text-lg py-3 border-b border-gray-100 transition">Broadband</a>
+                <a href="#entertainment-plans" class="text-gray-800 hover:text-brand-red font-bold text-lg py-3 border-b border-gray-100 transition">OTT Plans</a>
+                
+                <a href="tel:04067876767" class="flex items-center justify-center text-brand-black font-extrabold text-xl py-4 border-b border-gray-100 transition hover:text-brand-red">
+                    <span class="mr-2 text-brand-red"><i class="fas fa-phone-alt"></i></span> 040 6787 6767
+                </a>
+                
+                <a href="#new-connection" class="bg-brand-red text-white px-5 py-3.5 rounded-xl font-bold hover:bg-red-700 transition text-center mt-6 shadow-md shadow-red-500/30">Get New Connection</a>
+            </div>
+        </div>
+    </nav>
+
+    <section id="new-connection" class="relative bg-brand-light text-brand-black py-20 lg:py-28 overflow-hidden">
+        
+        <div class="absolute inset-0 bg-[url('dvpl-family-hero.jpg')] bg-cover bg-center bg-no-repeat opacity-100"></div>
+        
+        <div class="absolute inset-0 bg-gradient-to-r from-white/85 via-white/40 to-transparent"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <div>
+                    <span class="uppercase tracking-widest text-brand-red font-bold text-sm mb-4 block drop-shadow-sm">Welcome to the future of connectivity</span>
+                    <h1 class="text-5xl md:text-6xl font-extrabold mb-6 text-brand-black drop-shadow-md">Broadband Plans in <span class="gradient-text">Hyderabad</span></h1>
+                    
+                    <div class="flex flex-col gap-3 mb-8">
+                        <div class="inline-flex items-center bg-white/95 backdrop-blur-sm border border-brand-red/30 rounded-full px-5 py-2 shadow-md shadow-red-500/10 w-fit">
+                            <span class="text-brand-red font-bold mr-2 text-xl">⚡</span>
+                            <span class="text-gray-800 font-medium tracking-wide">Plans ranging from <strong class="text-brand-red">40 Mbps</strong> up to <strong class="text-brand-red">1 Gbps</strong></span>
+                        </div>
+                        
+                        <div class="inline-flex items-center bg-gradient-to-r from-brand-red to-[#ff4b4b] rounded-full px-5 py-2 shadow-lg shadow-red-500/30 w-fit transform hover:scale-105 transition-transform duration-300">
+                            <span class="text-white font-bold mr-2 text-xl">📺</span>
+                            <span class="text-white font-medium tracking-wide">
+                                <strong class="font-extrabold text-yellow-300">Internet + OTT Combo Pack:</strong> 
+                                Featuring <strong class="font-extrabold text-white">30 OTT Mega Pack</strong> 
+                                &amp; <strong class="font-extrabold text-white">350 Live TV Channels</strong>
+                            </span>
+                        </div>
+                    </div>
+
+                    <p class="text-xl text-gray-800 font-medium max-w-xl mb-10 drop-shadow-sm bg-white/40 p-2 rounded-lg backdrop-blur-sm inline-block">Experience ultra-fast, reliable fiber-optic internet tailored for your home and business needs across the city.</p>
+                    <div class="flex gap-4">
+                        <a href="#data-plans" class="bg-brand-red text-white px-8 py-3 rounded-full font-bold text-lg hover:bg-red-700 transition shadow-lg shadow-red-500/30">View Plans</a>
+                    </div>
+                </div>
+
+                <div class="bg-white/95 backdrop-blur-md p-8 rounded-2xl border border-gray-200 shadow-2xl max-w-md ml-auto w-full">
+                    <h3 class="text-2xl font-bold text-brand-black mb-2">Get a New Connection</h3>
+                    <p class="text-gray-600 mb-6 text-sm">Fill out the details below and our team will contact you shortly.</p>
+                    
+                    <form id="leadForm" action="https://formsubmit.co/marketing@dvpl.org" method="POST" class="space-y-4">
+                        <input type="hidden" name="_subject" value="New Website Lead - DVPL Connection">
+                        <input type="hidden" name="_captcha" value="false">
+                        <input type="hidden" name="_template" value="table">
+                        
+                        <div>
+                            <input type="text" name="Name" placeholder="Name" class="w-full px-4 py-3 rounded-xl bg-white border border-gray-300 text-gray-900 placeholder-gray-500 focus:ring-2 focus:ring-brand-red outline-none transition shadow-sm" required>
+                        </div>
+                        <div>
+                            <input type="tel" name="Phone" placeholder="Phone" class="w-full px-4 py-3 rounded-xl bg-white border border-gray-300 text-gray-900 placeholder-gray-500 focus:ring-2 focus:ring-brand-red outline-none transition shadow-sm" required>
+                        </div>
+                        <div>
+                            <input type="email" name="Email" placeholder="Email" class="w-full px-4 py-3 rounded-xl bg-white border border-gray-300 text-gray-900 placeholder-gray-500 focus:ring-2 focus:ring-brand-red outline-none transition shadow-sm" required>
+                        </div>
+                        
+                        <div>
+                            <select id="areaSelect" name="Service_Area" class="w-full px-4 py-3 rounded-xl bg-white border border-gray-300 text-gray-900 focus:ring-2 focus:ring-brand-red outline-none transition shadow-sm" required>
+                                <option value="" disabled selected>Select your area</option>
+                                <option value="Allwyn Colony">Allwyn Colony</option>
+                                <option value="Jagadgiri Gutta">Jagadgiri Gutta</option>
+                                <option value="Shapur Nagar">Shapur Nagar</option>
+                                <option value="Gajularamaram">Gajularamaram</option>
+                                <option value="Chintal">Chintal</option>
+                                <option value="Suraram">Suraram</option>
+                                <option value="Quthbullapur">Quthbullapur</option>
+                                <option value="Dulapally">Dulapally</option>
+                                <option value="Kompally">Kompally</option>
+                                <option value="Gundlapochampally">Gundlapochampally</option>
+                                <option value="Kukatpally">Kukatpally</option>
+                                <option value="Addagutta">Addagutta</option>
+                                <option value="Nizampet">Nizampet</option>
+                                <option value="RajeevGandhi Nagar">RajeevGandhi Nagar</option>
+                                <option value="Pragathi Nagar">Pragathi Nagar</option>
+                                <option value="KPHB">KPHB</option>
+                                <option value="KPHB 4th Phase">KPHB 4th Phase</option>
+                                <option value="KPHB 15th Phase">KPHB 15th Phase</option>
+                                <option value="KPHB 6th Phase">KPHB 6th Phase</option>
+                                <option value="Gokul Plots">Gokul Plots</option>
+                                <option value="Hydernagar">Hydernagar</option>
+                                <option value="Bharath Nagar">Bharath Nagar</option>
+                                <option value="Moosapet">Moosapet</option>
+                                <option value="SR Nagar">SR Nagar</option>
+                                <option value="unlisted" class="font-bold text-brand-red">My area is not listed</option>
+                            </select>
+                        </div>
+
+                        <div>
+                            <textarea name="Location" placeholder="Location (Enter full address & Pin code)" rows="3" class="w-full px-4 py-3 rounded-xl bg-white border border-gray-300 text-gray-900 placeholder-gray-500 focus:ring-2 focus:ring-brand-red outline-none transition resize-none shadow-sm" required></textarea>
+                        </div>
+
+                        <div id="waitlistMsg" class="hidden bg-red-50 border border-brand-red/30 text-brand-red text-sm px-4 py-3 rounded-xl mt-2">
+                            We are rapidly expanding! Join our waitlist and we will notify you the moment DVPL fiber reaches your area.
+                        </div>
+
+                        <button type="submit" id="mainSubmitBtn" class="w-full bg-brand-red text-white py-3 rounded-xl font-bold hover:bg-red-700 transition shadow-lg shadow-red-500/40 mt-2">Submit</button>
+                        <button type="submit" id="waitlistSubmitBtn" class="hidden w-full bg-gray-800 text-white py-3 rounded-xl font-bold hover:bg-gray-900 transition shadow-lg mt-2">Join Waitlist</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="data-plans" class="py-20 bg-brand-light relative overflow-hidden">
+        <div class="absolute inset-0 pointer-events-none" style="background-image: url('data:image/svg+xml,%3Csvg xmlns=\'http://www.w3.org/2000/svg\' viewBox=\'0 0 1440 800\' preserveAspectRatio=\'none\'%3E%3Cg stroke=\'%23e50914\' fill=\'none\' stroke-width=\'2\' opacity=\'0.1\'%3E%3Cpath d=\'M0,200 C300,400 400,0 800,200 C1200,400 1300,100 1440,300\'/%3E%3Cpath d=\'M0,220 C320,420 420,20 820,220 C1220,420 1320,120 1440,320\'/%3E%3Cpath d=\'M0,240 C340,440 440,40 840,240 C1240,440 1340,140 1440,340\'/%3E%3Cpath d=\'M0,600 C300,800 500,300 900,500 C1300,700 1300,400 1440,600\'/%3E%3Cpath d=\'M0,620 C320,820 520,320 920,520 C1320,720 1320,420 1440,620\'/%3E%3C/g%3E%3C/svg%3E'); background-size: cover; background-position: center;"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-extrabold text-brand-black mb-4">Choose Your Data Plan</h2>
+                <p class="text-gray-500 text-lg">High-speed internet that powers your digital life without limits.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 items-center">
+                <div class="plan-card bg-white rounded-2xl shadow-lg border border-gray-200 p-8 transition duration-300 relative overflow-hidden h-full">
+                    <div class="absolute top-0 right-0 bg-gray-800 text-white text-xs font-bold px-3 py-1 rounded-bl-lg">Introductory</div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-2 mt-1">DVPL @ 40 Mbps</h3>
+                    <div class="text-4xl font-extrabold text-brand-black mb-6">₹350<span class="text-sm text-gray-500 font-medium">/mo</span></div>
+                    <ul class="space-y-3 mb-8 text-sm text-gray-600 font-medium">
+                        <li class="flex justify-between border-b border-gray-100 pb-2"><span>Quarterly:</span> <span class="text-gray-900">₹1050</span></li>
+                        <li class="flex justify-between border-b border-gray-100 pb-2"><span>Half-Yearly:</span> <span class="text-gray-900">₹2100</span></li>
+                        <li class="flex justify-between"><span>Yearly:</span> <span class="text-gray-900">₹4200</span></li>
+                    </ul>
+                    <a href="#" class="block w-full text-center bg-brand-red text-white py-3 rounded-xl font-semibold hover:bg-red-700 transition shadow-md shadow-red-500/20">Get Started</a>
+                </div>
+
+                <div class="plan-card bg-white rounded-2xl shadow-lg border border-gray-200 p-8 transition duration-300 h-full">
+                    <h3 class="text-xl font-bold text-gray-800 mb-2 mt-1">DVPL @ 75 Mbps</h3>
+                    <div class="text-4xl font-extrabold text-brand-black mb-6">₹500<span class="text-sm text-gray-500 font-medium">/mo</span></div>
+                    <ul class="space-y-3 mb-8 text-sm text-gray-600 font-medium">
+                        <li class="flex justify-between border-b border-gray-100 pb-2"><span>Quarterly:</span> <span class="text-gray-900">₹1500</span></li>
+                        <li class="flex justify-between border-b border-gray-100 pb-2"><span>Half-Yearly:</span> <span class="text-gray-900">₹2994</span></li>
+                        <li class="flex justify-between"><span>Yearly:</span> <span class="text-gray-900">₹5988</span></li>
+                    </ul>
+                    <a href="#" class="block w-full text-center bg-brand-red text-white py-3 rounded-xl font-semibold hover:bg-red-700 transition shadow-md shadow-red-500/20">Get Started</a>
+                </div>
+
+                <div class="highlighted-card bg-white rounded-2xl shadow-2xl shadow-red-500/20 border-2 border-brand-red p-8 transition duration-300 relative overflow-hidden transform scale-105 z-10">
+                    <div class="absolute top-0 right-0 bg-brand-red text-white text-xs font-bold px-4 py-1.5 rounded-bl-xl tracking-wide shadow-md">Most Popular</div>
+                    <h3 class="text-xl font-bold text-brand-red mb-2 mt-1">DVPL @ 100 Mbps</h3>
+                    <div class="text-4xl font-extrabold text-brand-black mb-6">₹600<span class="text-sm text-gray-500 font-medium">/mo</span></div>
+                    <ul class="space-y-3 mb-8 text-sm text-gray-600 font-medium">
+                        <li class="flex justify-between border-b border-gray-100 pb-2"><span>Quarterly:</span> <span class="text-gray-900 font-bold">₹1800</span></li>
+                        <li class="flex justify-between border-b border-gray-100 pb-2"><span>Half-Yearly:</span> <span class="text-gray-900 font-bold">₹3600</span></li>
+                        <li class="flex justify-between"><span>Yearly:</span> <span class="text-gray-900 font-bold">₹7200</span></li>
+                    </ul>
+                    <a href="#" class="block w-full text-center bg-brand-red text-white py-3 rounded-xl font-bold hover:bg-red-700 transition shadow-lg shadow-red-500/40">Get Started</a>
+                </div>
+
+                <div class="plan-card bg-white rounded-2xl shadow-lg border border-gray-200 p-8 transition duration-300 h-full">
+                    <h3 class="text-xl font-bold text-gray-800 mb-2 mt-1">DVPL @ 200 Mbps</h3>
+                    <div class="text-4xl font-extrabold text-brand-black mb-6">₹900<span class="text-sm text-gray-500 font-medium">/mo</span></div>
+                    <ul class="space-y-3 mb-8 text-sm text-gray-600 font-medium">
+                        <li class="flex justify-between border-b border-gray-100 pb-2"><span>Quarterly:</span> <span class="text-gray-900">₹2700</span></li>
+                        <li class="flex justify-between border-b border-gray-100 pb-2"><span>Half-Yearly:</span> <span class="text-gray-900">₹5400</span></li>
+                        <li class="flex justify-between"><span>Yearly:</span> <span class="text-gray-900">₹10800</span></li>
+                    </ul>
+                    <a href="#" class="block w-full text-center bg-brand-red text-white py-3 rounded-xl font-semibold hover:bg-red-700 transition shadow-md shadow-red-500/20">Get Started</a>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mt-12">
+                 <div class="plan-card bg-white rounded-2xl shadow-lg border border-gray-200 p-8 transition duration-300">
+                    <h3 class="text-xl font-bold text-gray-800 mb-2">DVPL @ 300 Mbps</h3>
+                    <div class="text-4xl font-extrabold text-brand-black mb-6">₹1350<span class="text-sm text-gray-500 font-medium">/mo</span></div>
+                    <ul class="space-y-3 mb-8 text-sm text-gray-600 font-medium">
+                        <li class="flex justify-between border-b border-gray-100 pb-2"><span>Quarterly:</span> <span class="text-gray-900">₹4050</span></li>
+                        <li class="flex justify-between border-b border-gray-100 pb-2"><span>Half-Yearly:</span> <span class="text-gray-900">₹8100</span></li>
+                        <li class="flex justify-between"><span>Yearly:</span> <span class="text-gray-900">₹16200</span></li>
+                    </ul>
+                    <a href="#" class="block w-full text-center bg-brand-red text-white py-3 rounded-xl font-semibold hover:bg-red-700 transition shadow-md shadow-red-500/20">Get Started</a>
+                </div>
+                 <div class="plan-card bg-white rounded-2xl shadow-lg border border-gray-200 p-8 transition duration-300">
+                    <h3 class="text-xl font-bold text-gray-800 mb-2">DVPL @ 500 Mbps</h3>
+                    <div class="text-4xl font-extrabold text-brand-black mb-6">₹2200<span class="text-sm text-gray-500 font-medium">/mo</span></div>
+                    <ul class="space-y-3 mb-8 text-sm text-gray-600 font-medium">
+                        <li class="flex justify-between border-b border-gray-100 pb-2"><span>Quarterly:</span> <span class="text-gray-900">₹6600</span></li>
+                        <li class="flex justify-between border-b border-gray-100 pb-2"><span>Half-Yearly:</span> <span class="text-gray-900">₹13200</span></li>
+                        <li class="flex justify-between"><span>Yearly:</span> <span class="text-gray-900">₹26400</span></li>
+                    </ul>
+                    <a href="#" class="block w-full text-center bg-brand-red text-white py-3 rounded-xl font-semibold hover:bg-red-700 transition shadow-md shadow-red-500/20">Get Started</a>
+                </div>
+                 <div class="plan-card bg-brand-black text-white rounded-2xl shadow-xl p-8 transition duration-300 border border-gray-800">
+                    <div class="inline-block bg-brand-red text-white text-xs font-bold px-3 py-1 rounded-full mb-4">Ultimate Speed</div>
+                    <h3 class="text-xl font-bold mb-2">DVPL @ 1000 Mbps</h3>
+                    <div class="text-4xl font-extrabold mb-6">₹3500<span class="text-sm text-gray-400 font-medium">/mo</span></div>
+                    <ul class="space-y-3 mb-8 text-sm text-gray-300 font-medium">
+                        <li class="flex justify-between border-b border-gray-800 pb-2"><span>Quarterly:</span> <span class="text-white">₹10500</span></li>
+                        <li class="flex justify-between border-b border-gray-800 pb-2"><span>Half-Yearly:</span> <span class="text-white">₹21000</span></li>
+                        <li class="flex justify-between"><span>Yearly:</span> <span class="text-white">₹42000</span></li>
+                    </ul>
+                    <a href="#" class="block w-full text-center bg-brand-red text-white py-3 rounded-xl font-semibold hover:bg-red-700 transition shadow-md shadow-red-500/20">Get Started</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 bg-white relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+                
+                <div class="order-2 lg:order-1">
+                    <span class="uppercase tracking-widest text-brand-red font-bold text-sm mb-4 block">Seamless Entertainment</span>
+                    <h2 class="text-3xl md:text-5xl font-extrabold text-brand-black mb-6">The Ultimate Internet + <span class="text-brand-red">OTT Advantage</span></h2>
+                    <p class="text-lg text-gray-600 mb-6">Transform your living room into a cinematic powerhouse. With DVPL's ultra-fast fiber connection and bundled combo packs, enjoy <strong class="text-brand-black">300+ Live IP TV Channels</strong> and <strong class="text-brand-black">30+ Premium OTT Apps</strong> without a single drop in quality.</p>
+                    
+                    <div class="flex flex-wrap gap-2 mb-8">
+                        <span class="px-3 py-1.5 bg-[#00A8E1] text-white text-xs font-bold rounded shadow-sm flex items-center justify-center">prime video</span>
+                        <span class="px-3 py-1.5 bg-gradient-to-r from-[#0f172a] to-[#1d4ed8] text-white text-xs font-bold rounded shadow-sm flex items-center justify-center">JioHotstar</span>
+                        <span class="px-3 py-1.5 bg-[#8230c6] text-white text-xs font-bold rounded shadow-sm flex items-center justify-center">ZEE5</span>
+                        <span class="px-3 py-1.5 bg-[#ff0000] text-white text-xs font-bold rounded shadow-sm flex items-center justify-center">SunNxt</span>
+                        <span class="px-3 py-1.5 bg-[#e31e24] text-white text-xs font-bold rounded shadow-sm flex items-center justify-center">ETV Win</span>
+                        <span class="px-3 py-1.5 bg-[#ff6b00] text-white text-xs font-bold rounded shadow-sm flex items-center justify-center">aha</span>
+                        <span class="px-3 py-1.5 bg-gradient-to-r from-[#f97316] via-[#ec4899] to-[#8b5cf6] text-white text-xs font-bold rounded shadow-sm flex items-center justify-center">SONY LIV</span>
+                        <span class="px-3 py-1.5 bg-white text-[#ff0000] text-xs font-bold rounded shadow-sm border border-[#ff0000] flex items-center justify-center">hungama</span>
+                        <span class="px-3 py-1.5 bg-gray-100 text-gray-800 text-xs font-bold rounded border border-gray-200 flex items-center justify-center">+ 22 More</span>
+                    </div>
+                    
+                    <ul class="space-y-4 mb-10">
+                        <li class="flex items-start">
+                            <span class="flex-shrink-0 h-6 w-6 rounded-full bg-red-100 flex items-center justify-center text-brand-red font-bold mt-0.5 mr-4">✓</span>
+                            <span class="text-gray-800 font-semibold text-lg">Zero buffering on 4K Ultra HD streaming</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="flex-shrink-0 h-6 w-6 rounded-full bg-red-100 flex items-center justify-center text-brand-red font-bold mt-0.5 mr-4">✓</span>
+                            <span class="text-gray-800 font-semibold text-lg">300+ Live IP TV Channels included</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="flex-shrink-0 h-6 w-6 rounded-full bg-red-100 flex items-center justify-center text-brand-red font-bold mt-0.5 mr-4">✓</span>
+                            <span class="text-gray-800 font-semibold text-lg">Connect multiple smart TVs & devices simultaneously</span>
+                        </li>
+                    </ul>
+                    <a href="#entertainment-plans" class="inline-block bg-brand-red text-white px-8 py-3 rounded-full font-bold text-lg hover:bg-red-700 transition shadow-lg shadow-red-500/40">Explore Combo Packs</a>
+                </div>
+
+                <div class="order-1 lg:order-2 relative mt-8 lg:mt-0 px-4 md:px-8">
+                    <div class="relative rounded-xl overflow-hidden shadow-2xl border-4 border-gray-900 bg-black">
+                        <img src="DVPLOTT.jpg" alt="DVPL Smart TV OTT Streaming" class="w-full h-auto object-cover transition duration-500 hover:scale-105">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="entertainment-plans" class="py-20 bg-brand-dark text-white border-t border-gray-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-extrabold mb-4">Our Entertainment Plans</h2>
+                <p class="text-gray-400 text-lg">Broadband bundled with your favorite OTT platforms.</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="plan-card bg-brand-black rounded-2xl p-8 border border-gray-800">
+                    <h3 class="text-2xl font-bold text-brand-red mb-1">E-Supreme</h3>
+                    <p class="text-gray-400 mb-6">100 Mpbs + OTTs</p>
+                    <ul class="space-y-4 mb-8 text-gray-300 font-medium">
+                        <li class="flex justify-between"><span>Quarterly:</span> <span class="text-white text-xl font-bold">₹2117</span></li>
+                        <li class="flex justify-between"><span>Half-Yearly:</span> <span class="text-white text-xl font-bold">₹4745</span></li>
+                        <li class="flex justify-between"><span>Yearly:</span> <span class="text-white text-xl font-bold">₹9321</span></li>
+                    </ul>
+                    <a href="#" class="block w-full text-center bg-brand-red text-white py-3 rounded-xl font-bold hover:bg-red-700 transition">Get Started</a>
+                </div>
+
+                <div class="plan-card bg-brand-red rounded-2xl p-8 transform scale-105 shadow-2xl shadow-red-900/50 flex flex-col justify-between">
+                    <div>
+                        <h3 class="text-2xl font-bold text-white mb-1">E-Ultimate</h3>
+                        <p class="text-red-200 mb-6">150 Mpbs + OTTs</p>
+                        <ul class="space-y-4 mb-8 text-red-100 font-medium">
+                            <li class="flex justify-between border-b border-red-500 pb-2"><span>Quarterly:</span> <span class="text-white text-xl font-bold">₹2711</span></li>
+                            <li class="flex justify-between border-b border-red-500 pb-2"><span>Half-Yearly:</span> <span class="text-white text-xl font-bold">₹5930</span></li>
+                            <li class="flex justify-between"><span>Yearly:</span> <span class="text-white text-xl font-bold">₹11691</span></li>
+                        </ul>
+                    </div>
+                    <a href="#" class="block w-full text-center bg-white text-brand-red py-3 rounded-xl font-bold hover:bg-gray-100 transition shadow-lg">Get Started</a>
+                </div>
+
+                <div class="plan-card bg-brand-black rounded-2xl p-8 border border-gray-800">
+                    <h3 class="text-2xl font-bold text-brand-red mb-1">E-Premium</h3>
+                    <p class="text-gray-400 mb-6">200 Mpbs + OTTs</p>
+                    <ul class="space-y-4 mb-8 text-gray-300 font-medium">
+                        <li class="flex justify-between"><span>Quarterly:</span> <span class="text-white text-xl font-bold">₹2795</span></li>
+                        <li class="flex justify-between"><span>Half-Yearly:</span> <span class="text-white text-xl font-bold">₹6016</span></li>
+                        <li class="flex justify-between"><span>Yearly:</span> <span class="text-white text-xl font-bold">₹11862</span></li>
+                    </ul>
+                    <a href="#" class="block w-full text-center bg-brand-red text-white py-3 rounded-xl font-bold hover:bg-red-700 transition">Get Started</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-20 bg-brand-light relative overflow-hidden border-t border-gray-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-extrabold text-brand-black mb-4">Our Network Areas in <span class="text-brand-red">Hyderabad</span></h2>
+                <p class="text-gray-500 text-lg max-w-2xl mx-auto">We are continuously expanding our state-of-the-art fiber network. Currently, DVPL delivers ultra-fast internet to these major locations.</p>
+            </div>
+
+            <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
+                <div class="bg-white rounded-xl p-4 shadow-sm border border-gray-100 flex items-center hover:shadow-md transition hover:border-brand-red/30 cursor-default">
+                    <span class="text-brand-red mr-3"><i class="fas fa-map-marker-alt"></i></span><span class="font-medium text-gray-800">Addagutta</span>
+                </div>
+                <div class="bg-white rounded-xl p-4 shadow-sm border border-gray-100 flex items-center hover:shadow-md transition hover:border-brand-red/30 cursor-default">
+                    <span class="text-brand-red mr-3"><i class="fas fa-map-marker-alt"></i></span><span class="font-medium text-gray-800">Allwyn Colony</span>
+                </div>
+                <div class="bg-white rounded-xl p-4 shadow-sm border border-gray-100 flex items-center hover:shadow-md transition hover:border-brand-red/30 cursor-default">
+                    <span class="text-brand-red mr-3"><i class="fas fa-map-marker-alt"></i></span><span class="font-medium text-gray-800">Bharath Nagar</span>
+                </div>
+                <div class="bg-white rounded-xl p-4 shadow-sm border border-gray-100 flex items-center hover:shadow-md transition hover:border-brand-red/30 cursor-default">
+                    <span class="text-brand-red mr-3"><i class="fas fa-map-marker-alt"></i></span><span class="font-medium text-gray-800">Chintal</span>
+                </div>
+                <div class="bg-white rounded-xl p-4 shadow-sm border border-gray-100 flex items-center hover:shadow-md transition hover:border-brand-red/30 cursor-default">
+                    <span class="text-brand-red mr-3"><i class="fas fa-map-marker-alt"></i></span><span class="font-medium text-gray-800">Dulapally</span>
+                </div>
+                <div class="bg-white rounded-xl p-4 shadow-sm border border-gray-100 flex items-center hover:shadow-md transition hover:border-brand-red/30 cursor-default">
+                    <span class="text-brand-red mr-3"><i class="fas fa-map-marker-alt"></i></span><span class="font-medium text-gray-800">Gajularamaram</span>
+                </div>
+                <div class="bg-white rounded-xl p-4 shadow-sm border border-gray-100 flex items-center hover:shadow-md transition hover:border-brand-red/30 cursor-default">
+                    <span class="text-brand-red mr-3"><i class="fas fa-map-marker-alt"></i></span><span class="font-medium text-gray-800">Gokul Plots</span>
+                </div>
+                <div class="bg-white rounded-xl p-4 shadow-sm border border-gray-100 flex items-center hover:shadow-md transition hover:border-brand-red/30 cursor-default">
+                    <span class="text-brand-red mr-3"><i class="fas fa-map-marker-alt"></i></span><span class="font-medium text-gray-800">Gundlapochampally</span>
+                </div>
+                <div class="bg-white rounded-xl p-4 shadow-sm border border-gray-100 flex items-center hover:shadow-md transition hover:border-brand-red/30 cursor-default">
+                    <span class="text-brand-red mr-3"><i class="fas fa-map-marker-alt"></i></span><span class="font-medium text-gray-800">Hydernagar</span>
+                </div>
+                <div class="bg-white rounded-xl p-4 shadow-sm border border-gray-100 flex items-center hover:shadow-md transition hover:border-brand-red/30 cursor-default">
+                    <span class="text-brand-red mr-3"><i class="fas fa-map-marker-alt"></i></span><span class="font-medium text-gray-800">Jagadgiri Gutta</span>
+                </div>
+                <div class="bg-white rounded-xl p-4 shadow-sm border border-gray-100 flex items-center hover:shadow-md transition hover:border-brand-red/30 cursor-default">
+                    <span class="text-brand-red mr-3"><i class="fas fa-map-marker-alt"></i></span><span class="font-medium text-gray-800">Kompally</span>
+                </div>
+                <div class="bg-white rounded-xl p-4 shadow-sm border border-gray-100 flex items-center hover:shadow-md transition hover:border-brand-red/30 cursor-default">
+                    <span class="text-brand-red mr-3"><i class="fas fa-map-marker-alt"></i></span><span class="font-medium text-gray-800">KPHB</span>
+                </div>
+                <div class="bg-white rounded-xl p-4 shadow-sm border border-gray-100 flex items-center hover:shadow-md transition hover:border-brand-red/30 cursor-default">
+                    <span class="text-brand-red mr-3"><i class="fas fa-map-marker-alt"></i></span><span class="font-medium text-gray-800">KPHB 4th Phase</span>
+                </div>
+                <div class="bg-white rounded-xl p-4 shadow-sm border border-gray-100 flex items-center hover:shadow-md transition hover:border-brand-red/30 cursor-default">
+                    <span class="text-brand-red mr-3"><i class="fas fa-map-marker-alt"></i></span><span class="font-medium text-gray-800">KPHB 6th Phase</span>
+                </div>
+                <div class="bg-white rounded-xl p-4 shadow-sm border border-gray-100 flex items-center hover:shadow-md transition hover:border-brand-red/30 cursor-default">
+                    <span class="text-brand-red mr-3"><i class="fas fa-map-marker-alt"></i></span><span class="font-medium text-gray-800">KPHB 15th Phase</span>
+                </div>
+                <div class="bg-white rounded-xl p-4 shadow-sm border border-gray-100 flex items-center hover:shadow-md transition hover:border-brand-red/30 cursor-default">
+                    <span class="text-brand-red mr-3"><i class="fas fa-map-marker-alt"></i></span><span class="font-medium text-gray-800">Kukatpally</span>
+                </div>
+                <div class="bg-white rounded-xl p-4 shadow-sm border border-gray-100 flex items-center hover:shadow-md transition hover:border-brand-red/30 cursor-default">
+                    <span class="text-brand-red mr-3"><i class="fas fa-map-marker-alt"></i></span><span class="font-medium text-gray-800">Moosapet</span>
+                </div>
+                <div class="bg-white rounded-xl p-4 shadow-sm border border-gray-100 flex items-center hover:shadow-md transition hover:border-brand-red/30 cursor-default">
+                    <span class="text-brand-red mr-3"><i class="fas fa-map-marker-alt"></i></span><span class="font-medium text-gray-800">Nizampet</span>
+                </div>
+                <div class="bg-white rounded-xl p-4 shadow-sm border border-gray-100 flex items-center hover:shadow-md transition hover:border-brand-red/30 cursor-default">
+                    <span class="text-brand-red mr-3"><i class="fas fa-map-marker-alt"></i></span><span class="font-medium text-gray-800">Pragathi Nagar</span>
+                </div>
+                <div class="bg-white rounded-xl p-4 shadow-sm border border-gray-100 flex items-center hover:shadow-md transition hover:border-brand-red/30 cursor-default">
+                    <span class="text-brand-red mr-3"><i class="fas fa-map-marker-alt"></i></span><span class="font-medium text-gray-800">Quthbullapur</span>
+                </div>
+                <div class="bg-white rounded-xl p-4 shadow-sm border border-gray-100 flex items-center hover:shadow-md transition hover:border-brand-red/30 cursor-default">
+                    <span class="text-brand-red mr-3"><i class="fas fa-map-marker-alt"></i></span><span class="font-medium text-gray-800">RajeevGandhi Nagar</span>
+                </div>
+                <div class="bg-white rounded-xl p-4 shadow-sm border border-gray-100 flex items-center hover:shadow-md transition hover:border-brand-red/30 cursor-default">
+                    <span class="text-brand-red mr-3"><i class="fas fa-map-marker-alt"></i></span><span class="font-medium text-gray-800">Shapur Nagar</span>
+                </div>
+                <div class="bg-white rounded-xl p-4 shadow-sm border border-gray-100 flex items-center hover:shadow-md transition hover:border-brand-red/30 cursor-default">
+                    <span class="text-brand-red mr-3"><i class="fas fa-map-marker-alt"></i></span><span class="font-medium text-gray-800">SR Nagar</span>
+                </div>
+                <div class="bg-white rounded-xl p-4 shadow-sm border border-gray-100 flex items-center hover:shadow-md transition hover:border-brand-red/30 cursor-default">
+                    <span class="text-brand-red mr-3"><i class="fas fa-map-marker-alt"></i></span><span class="font-medium text-gray-800">Suraram</span>
+                </div>
+            </div>
+            
+            <div class="mt-12 text-center">
+                <p class="text-gray-600 mb-4">Don't see your area listed?</p>
+                <a href="#new-connection" class="inline-block bg-white text-brand-black border border-gray-300 px-6 py-2.5 rounded-full font-bold hover:border-brand-red hover:text-brand-red transition shadow-sm">Join the Waitlist</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-20 bg-white relative overflow-hidden">
+        <div class="absolute inset-0 pointer-events-none" style="background-image: url('data:image/svg+xml,%3Csvg xmlns=\'http://www.w3.org/2000/svg\' viewBox=\'0 0 1440 800\' preserveAspectRatio=\'none\'%3E%3Cg stroke=\'%23e50914\' fill=\'none\' stroke-width=\'2\' opacity=\'0.06\'%3E%3Cpath d=\'M0,600 C300,400 500,800 900,600 C1300,400 1300,700 1440,500\'/%3E%3Cpath d=\'M0,620 C320,420 520,820 920,620 C1320,420 1320,720 1440,520\'/%3E%3Cpath d=\'M0,640 C340,440 540,840 940,640 C1340,440 1340,740 1440,540\'/%3E%3C/g%3E%3C/svg%3E'); background-size: cover; background-position: center;"></div>
+
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <h2 class="text-3xl md:text-4xl font-extrabold text-center text-brand-black mb-12">Frequently Asked Questions</h2>
+            
+            <div class="space-y-6">
+                <div class="bg-brand-light rounded-xl p-6 border border-gray-200">
+                    <h4 class="text-lg font-bold text-gray-900 mb-2">What is DVPL Broadband?</h4>
+                    <p class="text-gray-600">DVPL Broadband is a high-speed internet service provider offering reliable fiber-optic connectivity across Hyderabad. We provide plans for homes, offices, SMEs, and OTT streaming users.</p>
+                </div>
+                <div class="bg-brand-light rounded-xl p-6 border border-gray-200">
+                    <h4 class="text-lg font-bold text-gray-900 mb-2">Is DVPL Broadband available in my area?</h4>
+                    <p class="text-gray-600">DVPL is currently available in the areas listed in our network grid above, including Kukatpally, KPHB, Nizampet, and surrounding regions. Select your area in the form to get started, or join the waitlist if your area is not yet listed.</p>
+                </div>
+                <div class="bg-brand-light rounded-xl p-6 border border-gray-200">
+                    <h4 class="text-lg font-bold text-gray-900 mb-2">What OTT platforms are included in DVPL bundles?</h4>
+                    <p class="text-gray-600">With our OTT bundled plans, you get access to popular platforms such as JioHotstar, ZEE5, Sun Nxt, Aha, ETV Win, Sony LIV, and more.</p>
+                </div>
+                <div class="bg-brand-light rounded-xl p-6 border border-gray-200">
+                    <h4 class="text-lg font-bold text-gray-900 mb-2">How quickly can I get my broadband installed?</h4>
+                    <p class="text-gray-600">Installation is usually done within 24–48 hours after booking, depending on the availability in your area and building permissions.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-brand-dark pt-16 pb-8 border-t-4 border-brand-red text-gray-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
+                <div>
+                    <a href="#" class="mb-4 inline-block">
+                        <img src="https://dvpl.in/wp-content/uploads/2024/06/Page-121Logo2.png" alt="DVPL Logo" class="h-10 w-auto opacity-90 brightness-200">
+                    </a>
+                    <p class="text-sm text-gray-400 mb-6">Get the fastest internet today in Hyderabad with seamless connectivity and dedicated support.</p>
+                    <div class="text-brand-red font-bold text-xl flex items-center gap-2">
+                        <span>📞</span> 040 6787 6767
+                    </div>
+                </div>
+                <div>
+                    <h4 class="text-white font-bold text-lg mb-6">Quick Links</h4>
+                    <ul class="space-y-3 text-sm">
+                        <li><a href="#" class="hover:text-brand-red transition">Broadband Plans</a></li>
+                        <li><a href="#" class="hover:text-brand-red transition">Gated Community</a></li>
+                        <li><a href="#" class="hover:text-brand-red transition">Fiber Leasing</a></li>
+                        <li><a href="#" class="hover:text-brand-red transition">About Us</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-white font-bold text-lg mb-6">Enterprise</h4>
+                    <ul class="space-y-3 text-sm">
+                        <li><a href="#" class="hover:text-brand-red transition">SME Broadband</a></li>
+                        <li><a href="#" class="hover:text-brand-red transition">SD WAN & Leased Line</a></li>
+                        <li><a href="#" class="hover:text-brand-red transition">Co Location</a></li>
+                        <li><a href="#" class="hover:text-brand-red transition">Private Network</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-white font-bold text-lg mb-6">Contact Us</h4>
+                    <address class="not-italic text-sm text-gray-400 space-y-3 mb-4">
+                        <p>D-Atum Vilcom Pvt Ltd</p>
+                        <p>1-8-741, Prakash Nagar, Begumpet,<br>Hyderabad, Telangana 500016.</p>
+                    </address>
+                    <a href="mailto:support@dvpl.in" class="block text-sm hover:text-brand-red mb-1">support@dvpl.in</a>
+                    <a href="mailto:sales@dvpl.in" class="block text-sm hover:text-brand-red">sales@dvpl.in</a>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-800 pt-8 flex flex-col md:flex-row justify-between items-center text-xs text-gray-500">
+                <p>&copy; 2024 DVPL | Designed and Developed by Snaptics.</p>
+                <div class="flex space-x-6 mt-4 md:mt-0">
+                    <a href="#" class="hover:text-white transition">Privacy Policy</a>
+                    <a href="#" class="hover:text-white transition">Refund Policy</a>
+                    <a href="#" class="hover:text-white transition">Terms & Conditions</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // --- Mobile Menu Logic ---
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        const mobileLinks = mobileMenu.querySelectorAll('a');
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+
+        // --- Form Waitlist Logic ---
+        document.addEventListener('DOMContentLoaded', function() {
+            const areaSelect = document.getElementById('areaSelect');
+            const mainSubmitBtn = document.getElementById('mainSubmitBtn');
+            const waitlistSubmitBtn = document.getElementById('waitlistSubmitBtn');
+            const waitlistMsg = document.getElementById('waitlistMsg');
+            const leadForm = document.getElementById('leadForm');
+            const subjectInput = leadForm.querySelector('input[name="_subject"]');
+
+            areaSelect.addEventListener('change', function() {
+                if (this.value === 'unlisted') {
+                    mainSubmitBtn.classList.add('hidden');
+                    waitlistSubmitBtn.classList.remove('hidden');
+                    waitlistMsg.classList.remove('hidden');
+                    
+                    leadForm.action = "https://formsubmit.co/waitlist@dvpl.org";
+                    subjectInput.value = "New WAITLIST Request - Area Not Listed";
+                } else {
+                    mainSubmitBtn.classList.remove('hidden');
+                    waitlistSubmitBtn.classList.add('hidden');
+                    waitlistMsg.classList.add('hidden');
+                    
+                    leadForm.action = "https://formsubmit.co/marketing@dvpl.org";
+                    subjectInput.value = "New Website Lead - DVPL Connection";
+                }
+            });
+        });
+    </script>
+</body>
+</html>
