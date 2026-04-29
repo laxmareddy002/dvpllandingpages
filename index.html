@@ -1,6 +1,14 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+    <script>(function (w, d, s, l, i) {
+            w[l] = w[l] || []; w[l].push({
+                'gtm.start':
+                    new Date().getTime(), event: 'gtm.js'
+            }); var f = d.getElementsByTagName(s)[0],
+                j = d.createElement(s), dl = l != 'dataLayer' ? '&l=' + l : ''; j.async = true; j.src =
+                    'https://www.googletagmanager.com/gtm.js?id=' + i + dl; f.parentNode.insertBefore(j, f);
+        })(window, document, 'script', 'dataLayer', 'GTM-K22G6K8D');</script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Broadband, Internet & WiFi Connection Plans in Hyderabad | DVPL</title>
@@ -36,12 +44,13 @@
 </head>
 <body class="bg-brand-light text-slate-800 font-sans antialiased">
 
+    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-K22G6K8D" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <nav class="bg-white shadow-md sticky top-0 z-50 relative">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="flex justify-between h-20 items-center">
+            <div class="flex justify-between h-16 md:h-20 items-center">
                 <div class="flex-shrink-0 flex items-center">
                     <a href="#">
-                        <img src="https://dvpl.in/wp-content/uploads/2024/06/Page-121Logo2.png" alt="DVPL Logo" class="h-10 w-auto opacity-90">
+                        <img src="https://dvpl.in/wp-content/uploads/2024/06/Page-121Logo2.png" alt="DVPL Logo" class="h-8 md:h-10 w-auto opacity-90">
                     </a>
                 </div>
                 
@@ -57,13 +66,13 @@
                     <a href="#new-connection" class="bg-brand-red text-white px-5 py-2.5 rounded-full font-semibold hover:bg-red-700 transition shadow-lg shadow-red-500/30">New Connection</a>
                 </div>
                 
-                <div class="md:hidden flex items-center space-x-4">
-                    <a href="tel:04067876767" class="text-brand-red bg-red-50 p-2.5 rounded-full hover:bg-red-100 transition shadow-sm">
-                        <i class="fas fa-phone-alt"></i>
+                <div class="md:hidden flex items-center space-x-3">
+                    <a href="#new-connection" class="bg-brand-red text-white px-5 py-2 rounded-full text-sm font-bold shadow-md shadow-red-500/30 hover:bg-red-700 transition whitespace-nowrap">
+                        New Connection
                     </a>
                     
-                    <button id="mobile-menu-btn" class="text-gray-600 hover:text-brand-red focus:outline-none p-2">
-                        <svg class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <button id="mobile-menu-btn" class="text-gray-600 hover:text-brand-red focus:outline-none pl-1">
+                        <svg class="h-7 w-7" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
                         </svg>
                     </button>
@@ -71,7 +80,7 @@
             </div>
         </div>
 
-        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-gray-100 absolute w-full left-0 top-20 shadow-xl z-50">
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-gray-100 absolute w-full left-0 top-16 shadow-xl z-50">
             <div class="px-6 pt-4 pb-8 space-y-2 flex flex-col">
                 <a href="#" class="text-gray-800 hover:text-brand-red font-bold text-lg py-3 border-b border-gray-100 transition">About Us</a>
                 <a href="#data-plans" class="text-gray-800 hover:text-brand-red font-bold text-lg py-3 border-b border-gray-100 transition">Broadband</a>
@@ -80,8 +89,6 @@
                 <a href="tel:04067876767" class="flex items-center justify-center text-brand-black font-extrabold text-xl py-4 border-b border-gray-100 transition hover:text-brand-red">
                     <span class="mr-2 text-brand-red"><i class="fas fa-phone-alt"></i></span> 040 6787 6767
                 </a>
-                
-                <a href="#new-connection" class="bg-brand-red text-white px-5 py-3.5 rounded-xl font-bold hover:bg-red-700 transition text-center mt-6 shadow-md shadow-red-500/30">Get New Connection</a>
             </div>
         </div>
     </nav>
@@ -607,7 +614,7 @@
                 .then(response => response.json())
                 .then(data => {
                     if(data.success) {
-                        // Success! Change button green and reset form
+                        // Success! Change button text and reset form
                         activeBtn.innerText = 'Success! We will contact you.';
                         leadForm.reset();
                         
