@@ -49,7 +49,7 @@
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="flex justify-between h-16 md:h-20 items-center">
                 <div class="flex-shrink-0 flex items-center">
-                    <a href="#">
+                    <a href="https://www.dvpl.in">
                         <img src="https://dvpl.in/wp-content/uploads/2024/06/Page-121Logo2.png" alt="DVPL Logo" class="h-8 md:h-10 w-auto opacity-90">
                     </a>
                 </div>
@@ -59,11 +59,11 @@
                     <a href="#data-plans" class="text-gray-600 hover:text-brand-red font-medium transition">Broadband</a>
                     <a href="#entertainment-plans" class="text-gray-600 hover:text-brand-red font-medium transition">OTT Plans</a>
                     
+                    <a href="#connection-form" class="bg-brand-red text-white px-5 py-2.5 rounded-full font-semibold hover:bg-red-700 transition shadow-lg shadow-red-500/30">New Connection</a>
+                    
                     <a href="tel:04067876767" class="flex items-center text-brand-black font-extrabold text-lg hover:text-brand-red transition tracking-wide">
                         <span class="mr-2 text-brand-red"><i class="fas fa-phone-alt"></i></span> 040 6787 6767
                     </a>
-                    
-                    <a href="#connection-form" class="bg-brand-red text-white px-5 py-2.5 rounded-full font-semibold hover:bg-red-700 transition shadow-lg shadow-red-500/30">New Connection</a>
                 </div>
                 
                 <div class="md:hidden flex items-center space-x-3">
@@ -131,7 +131,7 @@
                     <h3 class="text-2xl font-bold text-brand-black mb-2">Get a New Connection</h3>
                     <p class="text-gray-600 mb-6 text-sm">Fill out the details below and our team will contact you shortly.</p>
                     
-                    <form id="leadForm" action="https://formsubmit.co/ajax/marketing@dvpl.org" method="POST" class="space-y-4">
+                    <form id="leadForm" action="https://formsubmit.co/marketing@dvpl.org" method="POST" class="space-y-4">
                         <input type="hidden" name="_subject" value="New Website Lead - DVPL Connection">
                         <input type="hidden" name="_captcha" value="false">
                         <input type="hidden" name="_template" value="table">
@@ -216,7 +216,7 @@
                 </div>
 
                 <div class="plan-card bg-white rounded-2xl shadow-lg border border-gray-200 p-8 transition duration-300 h-full">
-                    <h3 class="text-xl font-bold text-gray-800 mb-2 mt-1">DVPL @ 75 Mbps</h3>
+                    <h3 class="text-xl font-bold text-gray-800 mb-2 mt-1">DVPL @ 80 Mbps</h3>
                     <div class="text-4xl font-extrabold text-brand-black mb-6">₹500<span class="text-sm text-gray-500 font-medium">/mo</span></div>
                     <ul class="space-y-3 mb-8 text-sm text-gray-600 font-medium">
                         <li class="flex justify-between border-b border-gray-100 pb-2"><span>Quarterly:</span> <span class="text-gray-900">₹1500</span></li>
@@ -499,7 +499,7 @@
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
                 <div>
-                    <a href="#" class="mb-4 inline-block">
+                    <a href="https://www.dvpl.in" class="mb-4 inline-block">
                         <img src="https://dvpl.in/wp-content/uploads/2024/06/Page-121Logo2.png" alt="DVPL Logo" class="h-10 w-auto opacity-90 brightness-200">
                     </a>
                     <p class="text-sm text-gray-400 mb-6">Get the fastest internet today in Hyderabad with seamless connectivity and dedicated support.</p>
@@ -563,7 +563,7 @@
             });
         });
 
-        // --- Form Waitlist Logic & Background (AJAX) Submit ---
+        // --- Form Waitlist Logic (AJAX removed temporarily) ---
         document.addEventListener('DOMContentLoaded', function() {
             const areaSelect = document.getElementById('areaSelect');
             const mainSubmitBtn = document.getElementById('mainSubmitBtn');
@@ -572,70 +572,23 @@
             const leadForm = document.getElementById('leadForm');
             const subjectInput = leadForm.querySelector('input[name="_subject"]');
 
-            // 1. Handle Dropdown Changes (Update URLs to use /ajax/)
+            // 1. Handle Dropdown Changes (REMOVED ajax/ from action URLs)
             areaSelect.addEventListener('change', function() {
                 if (this.value === 'unlisted') {
                     mainSubmitBtn.classList.add('hidden');
                     waitlistSubmitBtn.classList.remove('hidden');
                     waitlistMsg.classList.remove('hidden');
                     
-                    leadForm.action = "https://formsubmit.co/ajax/waitlist@dvpl.org";
+                    leadForm.action = "https://formsubmit.co/waitlist@dvpl.org";
                     subjectInput.value = "New WAITLIST Request - Area Not Listed";
                 } else {
                     mainSubmitBtn.classList.remove('hidden');
                     waitlistSubmitBtn.classList.add('hidden');
                     waitlistMsg.classList.add('hidden');
                     
-                    leadForm.action = "https://formsubmit.co/ajax/marketing@dvpl.org";
+                    leadForm.action = "https://formsubmit.co/marketing@dvpl.org";
                     subjectInput.value = "New Website Lead - DVPL Connection";
                 }
-            });
-
-            // 2. Handle Form Submission in the Background
-            leadForm.addEventListener('submit', function(e) {
-                e.preventDefault(); // Stop the page from redirecting!
-
-                // Figure out which button the user clicked
-                const activeBtn = areaSelect.value === 'unlisted' ? waitlistSubmitBtn : mainSubmitBtn;
-                const originalText = activeBtn.innerText;
-                
-                // Show loading state
-                activeBtn.innerText = 'Sending...';
-                activeBtn.disabled = true;
-
-                // Send the data silently
-                fetch(leadForm.action, {
-                    method: 'POST',
-                    body: new FormData(leadForm),
-                    headers: {
-                        'Accept': 'application/json'
-                    }
-                })
-                .then(response => response.json())
-                .then(data => {
-                    if(data.success) {
-                        // Success! Change button text and reset form
-                        activeBtn.innerText = 'Success! We will contact you.';
-                        leadForm.reset();
-                        
-                        // Reset button text after 3 seconds
-                        setTimeout(() => {
-                            activeBtn.innerText = originalText;
-                            activeBtn.disabled = false;
-                        }, 3000);
-                    } else {
-                        // If it fails, they likely need to activate the email
-                        alert("Form Error: Please make sure you have clicked the 'Activate Form' link in your email inbox first!");
-                        activeBtn.innerText = originalText;
-                        activeBtn.disabled = false;
-                    }
-                })
-                .catch(error => {
-                    console.error(error);
-                    alert("Submission failed. Please check your internet connection.");
-                    activeBtn.innerText = originalText;
-                    activeBtn.disabled = false;
-                });
             });
         });
     </script>
